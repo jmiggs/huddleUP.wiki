@@ -1,5 +1,7 @@
 Welcome to the huddleUP wiki! 
 
+[Live Demo](https://huddleups.herokuapp.com/) 
+
 ### Table of Contents
 * [Background and Overview](https://github.com/jmiggs/huddleUP/wiki/Background-and-Overview)
 * [Functionality and MVP](https://github.com/jmiggs/huddleUP/wiki/Functionality-and-MVP)
