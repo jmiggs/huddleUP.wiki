@@ -1,10 +1,10 @@
-* **Backend Lead:** Miguel Delacruz
+* **Backend Lead:** [Miguel Delacruz](https://github.com/jmiggs)
   * Focused on data management and the API endpoints of the application
-* **Frontend Lead:** Dorian Brown
+* **Frontend Lead:** [Dorian Brown](https://github.com/DBsaiyan1321)
   * Focused on the UI and UX of the application
-* **Flex:** Bryan Linda
+* **Flex:** [Bryan Linda](https://github.com/blindaa121)
   * Splits between frontend and backend based on the needs of the application
-* **Flex:** Ngoc Ly
+* **Flex:** [Ngoc Ly](https://github.com/ngocthily)
   * Splits between frontend and backend based on the needs of the application
 
 ### Over The Weekend (May 9 and May 10, 2020)
