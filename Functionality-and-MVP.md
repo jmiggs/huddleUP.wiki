@@ -1,10 +1,11 @@
+# Core Features
 * Users authorization: sign up and log in users (including a demo login)
 * Users can host events and signup for events
 * Users can search for events by: location, time, and type of sport
 * Web and mobile application with responsive design
 * Production README
 
-## Bonus Features 
+# Bonus Features 
 * User ratings 
 * Users can be able to comment/chat on the sporting event page they are signed up for
 * Implement Google Maps API
